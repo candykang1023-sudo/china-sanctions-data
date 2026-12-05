@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-06 03:39:02+08:00",
+ "match": {
+  "threshold": 85,
+  "scorer": "max(ratio, token_sort_ratio) on normalized names; names under 4 chars exact only"
+ },
+ "sources": [
+  {
+   "source": "CSL",
+   "name": "U.S. Consolidated Screening List (ITA)",
+   "fetched_at": "2026-12-06 03:38:10+08:00",
+   "source_file_date": "2026-12-02T15:13:08+00:00",
+   "sha256": "01bdfc8e1093ff3d7a94474f97c93953e1b9a1cd01e9601e152ffd69c3806502",
+   "count": 26337
+  },
+  {
+   "source": "EU",
+   "name": "EU Financial Sanctions Files",
+   "fetched_at": "2026-12-06 03:38:10+08:00",
+   "source_file_date": "2026-11-27T12:03:46.168+01:00",
+   "sha256": "f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938",
+   "count": 6303
+  },
+  {
+   "source": "MOFCOM",
+   "name": "PRC Ministry of Commerce",
+   "fetched_at": "2026-12-06 03:38:10+08:00",
+   "source_file_date": "2026-08-05",
+   "sha256": "ef640c52efe415f1e04a5b44c2cb593273c5a9210ba56fc91d8cfcb79d4a1ab6",
+   "count": 290
+  },
+  {
+   "source": "OFAC",
+   "name": "U.S. Treasury OFAC",
+   "fetched_at": "2026-12-06 03:38:10+08:00",
+   "source_file_date": "",
+   "sha256": "fe616d3a99e651dcf41669b998e3066d9fa85ca231103c87e37eee77a62dbf34",
+   "count": 19630
+  },
+  {
+   "source": "UN",
+   "name": "UN Security Council",
+   "fetched_at": "2026-12-06 03:38:10+08:00",
+   "source_file_date": "2026-12-05T00:00:02.286Z",
+   "sha256": "11f53a423b9c23aabd6c4ffaa64539978de7f644cece2640e00df5b264d1e294",
+   "count": 1008
+  }
+ ],
+ "attribution": [
+  "Consolidated Screening List: International Trade Administration, U.S. Department of Commerce (trade.gov).",
+  "OFAC Specially Designated Nationals List: U.S. Department of the Treasury.",
+  "EU Financial Sanctions Files: European Commission (data.europa.eu).",
+  "UN Security Council Consolidated List: United Nations.",
+  "PRC Ministry of Commerce announcements: aqygzj.mofcom.gov.cn."
+ ],
+ "count": 33939,
+ "data_sha256": "f0997355914059d9864e8658b2373172827814955db4ece3ad4160938bc80c14"
+}
