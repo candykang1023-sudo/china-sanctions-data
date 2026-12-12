@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-12 12:39:57+08:00",
+ "match": {
+  "threshold": 85,
+  "scorer": "max(ratio, token_sort_ratio) on normalized names; names under 4 chars exact only"
+ },
+ "sources": [
+  {
+   "source": "CSL",
+   "name": "U.S. Consolidated Screening List (ITA)",
+   "fetched_at": "2026-12-12 12:39:43+08:00",
+   "source_file_date": "2026-12-10T15:01:58+00:00",
+   "sha256": "19ac05234b912d42aae2cb8538c3efa82814ce42f0d151782470166082fb3539",
+   "count": 26342
+  },
+  {
+   "source": "EU",
+   "name": "EU Financial Sanctions Files",
+   "fetched_at": "2026-12-12 12:39:43+08:00",
+   "source_file_date": "2026-12-10T15:54:36.135+01:00",
+   "sha256": "535dc79f649c22c939b4e8248bdbf5bacd12da3c220af627bba43a66b72449b4",
+   "count": 6443
+  },
+  {
+   "source": "MOFCOM",
+   "name": "PRC Ministry of Commerce",
+   "fetched_at": "2026-12-12 12:39:43+08:00",
+   "source_file_date": "2026-08-05",
+   "sha256": "ef640c52efe415f1e04a5b44c2cb593273c5a9210ba56fc91d8cfcb79d4a1ab6",
+   "count": 290
+  },
+  {
+   "source": "OFAC",
+   "name": "U.S. Treasury OFAC",
+   "fetched_at": "2026-12-12 12:39:43+08:00",
+   "source_file_date": "",
+   "sha256": "20bf386966f9c116c4a5a2727710cfb757b8f891570fd6893cb519ffd1ca8bcf",
+   "count": 19635
+  },
+  {
+   "source": "UN",
+   "name": "UN Security Council",
+   "fetched_at": "2026-12-12 12:39:43+08:00",
+   "source_file_date": "2026-12-12T00:00:03.979Z",
+   "sha256": "d399e0bcc768107bf7694cd534ecf42d3e264391558f6f0e5ba419ba97f522d6",
+   "count": 1008
+  }
+ ],
+ "attribution": [
+  "Consolidated Screening List: International Trade Administration, U.S. Department of Commerce (trade.gov).",
+  "OFAC Specially Designated Nationals List: U.S. Department of the Treasury.",
+  "EU Financial Sanctions Files: European Commission (data.europa.eu).",
+  "UN Security Council Consolidated List: United Nations.",
+  "PRC Ministry of Commerce announcements: aqygzj.mofcom.gov.cn."
+ ],
+ "count": 34084,
+ "data_sha256": "e44f5ca934339e58b84f5a3107402092f72bc9ee6209b7735555720f8fbc18fa"
+}
