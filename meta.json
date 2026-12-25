@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-26 01:59:39+08:00",
+ "match": {
+  "threshold": 85,
+  "scorer": "max(ratio, token_sort_ratio) on normalized names; names under 4 chars exact only"
+ },
+ "sources": [
+  {
+   "source": "CSL",
+   "name": "U.S. Consolidated Screening List (ITA)",
+   "fetched_at": "2026-12-26 01:59:28+08:00",
+   "source_file_date": "2026-12-21T12:43:18+00:00",
+   "sha256": "65e488a5b7c8676f3de26078d3530491844e5bc07ea39f3275ad24a1b0d243ac",
+   "count": 26391
+  },
+  {
+   "source": "EU",
+   "name": "EU Financial Sanctions Files",
+   "fetched_at": "2026-12-26 01:59:28+08:00",
+   "source_file_date": "2026-12-16T17:36:34.526+01:00",
+   "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a",
+   "count": 8009
+  },
+  {
+   "source": "MOFCOM",
+   "name": "PRC Ministry of Commerce",
+   "fetched_at": "2026-12-26 01:59:28+08:00",
+   "source_file_date": "2026-08-05",
+   "sha256": "ef640c52efe415f1e04a5b44c2cb593273c5a9210ba56fc91d8cfcb79d4a1ab6",
+   "count": 290
+  },
+  {
+   "source": "OFAC",
+   "name": "U.S. Treasury OFAC",
+   "fetched_at": "2026-12-26 01:59:28+08:00",
+   "source_file_date": "",
+   "sha256": "a91070b2e833967a9af5982a48b9a350ac05a6ac62e413ec50d791effc124113",
+   "count": 19635
+  },
+  {
+   "source": "UN",
+   "name": "UN Security Council",
+   "fetched_at": "2026-12-26 01:59:28+08:00",
+   "source_file_date": "2026-12-25T00:00:03.463Z",
+   "sha256": "a7600654fa73c0047349fdf16acd4b4a7a51bbae101a8ce85676759b3fc9c5c3",
+   "count": 1008
+  }
+ ],
+ "attribution": [
+  "Consolidated Screening List: International Trade Administration, U.S. Department of Commerce (trade.gov).",
+  "OFAC Specially Designated Nationals List: U.S. Department of the Treasury.",
+  "EU Financial Sanctions Files: European Commission (data.europa.eu).",
+  "UN Security Council Consolidated List: United Nations.",
+  "PRC Ministry of Commerce announcements: aqygzj.mofcom.gov.cn."
+ ],
+ "count": 35699,
+ "data_sha256": "f4d3348026c6defb38aee9ce55b3819ccfe9cd7440f59475ea247bd7ee9f4e5c"
+}
